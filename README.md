@@ -18,12 +18,12 @@ learning and problem-solving journey using Java.
 Leet-Code-Master/
 │
 ├── Easy/
-│   ├── Q 1
-│   └── Q 13
+│   ├── Q --
+│   └── Q --
 │
 ├── Medium/
-│   ├── Q 34
-│   └── Q 1927
+│   ├── Q --
+│   └── Q --
 │
 └── Hard/
     ├── Q
