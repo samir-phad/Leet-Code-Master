@@ -27,5 +27,5 @@ Leet-Code-Master/
 │
 └── Hard/
     ├── Q --
-    └── Q
+    └── Q --
 ```
